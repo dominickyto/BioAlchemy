@@ -1,2 +1,2 @@
 # BioAlchemy
-Products and serverces for the planet and health
+Products and services for the human health and planet.
